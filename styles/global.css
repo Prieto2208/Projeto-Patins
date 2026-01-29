@@ -8,7 +8,7 @@
 
 :root {
   --snitap-sun: #ffcd1e;
-  --snitap-sky-mind: #06b6d4;
+  --snitap-sky-mid: #06b6d4;
   --snitap-sky-light: #67e8f9;
   --snitap-joy-mid: #db2777;
   --snitap-joy-light: #f472b6;
@@ -20,10 +20,10 @@
 
   --ff-base: "Montserrat", sans-serif;
 
-  --text-sm: 0.875rem bold;
-  --text-base: 1rem bold;
-  --text-lg: 2.5rem bold;
-  --text-xl: 4rem bold;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 2.5rem;
+  --text-xl: 4rem;
 }
 
 html,
@@ -38,11 +38,13 @@ h2 {
 
 h1 {
   font-size: var(--text-xl);
+  font-weight: bold;
   line-height: 1.25;
 }
 
 h2 {
   font-size: var(--text-lg);
+  font-weight: bold;
   line-height: 1.2;
 }
 
